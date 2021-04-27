@@ -1,6 +1,12 @@
 **Welcome to the KDM_ICP12 wiki!**
 
 ***
+**ICP Tasks**
+For this ICP we used a text data to train the model for text generation, however RNN (including LSTM) are well known for time series data.
+Find a time series data (for example a company’s stock report etc.) and create an RNN (or LSTM) to train on that data and make predictions (for example predicting the stocks for that company).
+This will be a supervised regression problem, so compare the model prediction with actual values and report on model performance (accuracy and other evaluation parameters).
+
+***
 
 **WHAT I HAVE LEARNED IN THIS ICP**
 
@@ -41,7 +47,7 @@ IMPORTING THE LIBRARIES NEEDED FOR THIS TASK AND NOTICE WE READ THE DATASET
 VIEWING THE TOP 10 ROWS OF OUR DATASET
 ![](https://github.com/clairendo4/KDM_ICP12/blob/main/SCREENSHOT/2.png)
 splitting the data into training and test sets which helps prevent overfitting and helps investigate the generalization ability of our model.
-and performing feature scaling
+and performing feature scaling. used a dropout ratio of 0.2 with 4LSTM layers and and output layer
 ![](https://github.com/clairendo4/KDM_ICP12/blob/main/SCREENSHOT/3.png)
 TRAINING OUR MODEL , WE USED ADAM  OPTIMIZER AND MEAN_SQUARED_ERROR
 ![](https://github.com/clairendo4/KDM_ICP12/blob/main/SCREENSHOT/4.png)
@@ -52,10 +58,11 @@ VISUALIZING RESULTS
 ![](https://github.com/clairendo4/KDM_ICP12/blob/main/SCREENSHOT/7.png)
 **OBSERVATION**
 ***
-I observed that early 2020 there was a rise in tesla stock prices up until around the month of febuary where we noticed a significant drop and it starts rising steadily and hasn't dropped yet. 
+I observed that early 2020 there was a rise in tesla stock prices up until around the month of ferbuary where we noticed a significant drop and it starts rising steadily and hasn't dropped yet. the model prediction was very good for the past 
 **CHALLENGES**
 
 ***
 I DID NOT FACE ANY CHALLENGES WITH THIS ICP
 ***
 **VIDEO LINK**
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=7f1c8e17-4f15-4c2c-930d-ad17002e2394
