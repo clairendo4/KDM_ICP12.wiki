@@ -14,7 +14,13 @@ After completing CNN and some hands on we now focused on Recurrent Neural Networ
 ***
 
 In this ICP, We will perform time-series and forecasting modelling on a tesla stock dataset. time series forecasting models are the models that are capable to predict future values based on previously observed values. we will observe previous values and predict what the values will be in the future
+
+***
+
 **DATASET**
+
+***
+I GOT MY DATASET FROM https://www.kaggle.com/faressayah/stock-market-analysis-prediction-using-lstm/?select=Tesla.csv+-+Tesla.csv.csv
 The subject matter of this dataset explores Tesla's stock price from its initial public offering (IPO) to yesterday.
 Within the dataset one will encounter the following:
 The date - "Date"``
@@ -30,10 +36,26 @@ The stock's closing price that has been amended to include any distributions/cor
 **IMPLEMENTATION**
 
 ***
+IMPORTING THE LIBRARIES NEEDED FOR THIS TASK AND NOTICE WE READ THE DATASET
 ![](https://github.com/clairendo4/KDM_ICP12/blob/main/SCREENSHOT/1.png)
+VIEWING THE TOP 10 ROWS OF OUR DATASET
 ![](https://github.com/clairendo4/KDM_ICP12/blob/main/SCREENSHOT/2.png)
+splitting the data into training and test sets which helps prevent overfitting and helps investigate the generalization ability of our model.
+and performing feature scaling
 ![](https://github.com/clairendo4/KDM_ICP12/blob/main/SCREENSHOT/3.png)
+TRAINING OUR MODEL , WE USED ADAM  OPTIMIZER AND MEAN_SQUARED_ERROR
 ![](https://github.com/clairendo4/KDM_ICP12/blob/main/SCREENSHOT/4.png)
+GETTING THE PREDICTED STOCK PRICE
 ![](https://github.com/clairendo4/KDM_ICP12/blob/main/SCREENSHOT/5.png)
+VISUALIZING RESULTS
 ![](https://github.com/clairendo4/KDM_ICP12/blob/main/SCREENSHOT/6.png)
 ![](https://github.com/clairendo4/KDM_ICP12/blob/main/SCREENSHOT/7.png)
+**OBSERVATION**
+***
+I observed that early 2020 there was a rise in tesla stock prices up until around the month of febuary where we noticed a significant drop and it starts rising steadily and hasn't dropped yet. 
+**CHALLENGES**
+
+***
+I DID NOT FACE ANY CHALLENGES WITH THIS ICP
+***
+**VIDEO LINK**
